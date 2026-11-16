@@ -17,7 +17,7 @@ NOTE: the folder in the base directory is NOT the correct one. These only contai
 
 4. Set the category of the post to the correct one. This will be either staff, researchers, research or phd-alumni.
 
-5. Update the content. Note that for images the source (src) must be in the format: {{site.baseurl}}/images/[folder]/[filename].[extension]
+5. Update the content. New images should go into the relevant subfolder of the images directory (e.g. people) Note that for images the source (src) must be in the format: {{site.baseurl}}/images/[folder]/[filename].[extension]
    Images will not display correctly in the Preview for your .md page, but will show correctly on the site.
 
 6. To confirm you have set it up correctly, navigate to the base directory on github and refresh until the brown circle beside your commit turns into a green tick (usually take a few minutes). Then go to the website and force-refresh the page to renew the cache. In firefox, edge and chrome this is done using Ctrl+shift+R.
