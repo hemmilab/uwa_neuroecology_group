@@ -2,8 +2,8 @@
 layout: article
 title: "Mishka Iqbal"
 categories: researchers
-tags: [phd-students]
-excerpt: "PhD Student"
+tags: [masters-students]
+excerpt: "Masters Student"
 image:
   feature: 
   teaser: people/xx.png
